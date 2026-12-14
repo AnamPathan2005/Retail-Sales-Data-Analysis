@@ -1,47 +1,44 @@
 # Retail Sales Data Analysis
 
-## Project Overview
-Retail Sales Data Analysis is a Python-based data analysis project designed to analyse retail sales transactions and identify useful business insights. The project focuses on understanding sales performance, product trends, revenue generation, and customer purchasing patterns using Python and MySQL.
-
-## Objectives
-- Analyse retail sales transactions.
-- Identify top-performing products.
-- Understand revenue and sales trends.
-- Explore customer purchasing patterns.
-- Generate meaningful insights through data visualization.
+## Overview
+A beginner-friendly Python project that analyses retail sales data to understand revenue, product performance, categories, and regional sales.
 
 ## Technologies Used
-- **Programming Language:** Python
-- **Database:** MySQL
-- **Libraries:** Pandas, NumPy, Matplotlib
-- **Tools:** Jupyter Notebook, VS Code, MySQL
+- Python
+- Pandas
+- NumPy
+- MySQL
+- Matplotlib
+- CSV
 
-## Planned Implementation
-1. Load and understand retail sales data.
-2. Clean and preprocess data using Pandas and NumPy.
-3. Store and retrieve structured sales records using MySQL.
-4. Perform SQL queries to analyse revenue and product performance.
-5. Generate visualizations using Matplotlib.
-6. Summarize the findings and insights.
+## Current Features
+- Load retail sales data from a CSV file.
+- Check and remove duplicate records.
+- Handle missing values.
+- Calculate total sales and revenue.
+- Analyse category-wise sales.
+- Analyse monthly, product-wise, and region-wise sales.
 
 ## Project Structure
 ```text
 Retail-Sales-Data-Analysis/
-│
-├── README.md
+├── data/
+│   └── sales_data.csv
+├── outputs/
+│   └── charts/
+├── src/
+│   ├── data_cleaning.py
+│   └── analysis.py
 ├── main.py
-├── sales_data.csv
-├── database.py
-├── analysis.py
-├── visualizations.py
-└── requirements.txt
+├── requirements.txt
+└── README.md
 ```
 
-## Expected Outcome
-The project aims to provide insights into retail sales performance through data analysis and visualization, helping understand sales trends, product performance, and customer purchasing behaviour.
+## How to Run
+1. Clone the repository.
+2. Create and activate a Python virtual environment.
+3. Install dependencies using `python -m pip install -r requirements.txt`.
+4. Run `python main.py`.
 
 ## Project Status
-In Progress – Implementation and analysis are being developed.
-
----
-**Author:** Anam A. Pathan
+Currently under development. Database integration and sales visualizations will be added as the project progresses.

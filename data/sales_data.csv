@@ -1,0 +1,16 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,Region
+101,2026-01-05,Laptop,Electronics,2,55000,West
+102,2026-01-08,Mobile,Electronics,3,20000,North
+103,2026-01-12,Chair,Furniture,5,3000,South
+104,2026-02-02,Table,Furniture,2,7000,East
+105,2026-02-10,Headphones,Electronics,4,1500,West
+106,2026-02-15,Keyboard,Accessories,6,800,North
+107,2026-03-01,Mouse,Accessories,10,500,South
+108,2026-03-05,Monitor,Electronics,2,12000,East
+109,2026-03-12,Desk,Furniture,3,6000,West
+110,2026-03-18,Mobile,Electronics,2,22000,North
+111,2026-04-02,Laptop,Electronics,1,58000,South
+112,2026-04-09,Mouse,Accessories,8,500,East
+113,2026-04-15,Chair,Furniture,4,3200,West
+114,2026-04-20,Keyboard,Accessories,5,900,North
+115,2026-04-25,Monitor,Electronics,3,12500,South
